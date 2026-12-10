@@ -56,7 +56,7 @@ Als Referenz dienen zwei nicht-rekurrente Baselines:
 ├── .env                            # Umgebungsvariable ROCM
 ├── kohle.py                        # Datenaufbereitung, Training (Val) & finale Test-Evaluation
 ├── plot_test_or_eval_kohle.py      # Visualisierung der Fehlerverläufe & Beispielprognosen
-├── plot_convergence.py             # Visualisierung der Trainings-/Validierungs-Konvergenz
+├── plot_convergence_kohle.py             # Visualisierung der Trainings-/Validierungs-Konvergenz
 ├── artifacts_<run_tag>/            # Gespeicherte Checkpoints (.pt), Scaler, Metadaten & CSVs
 ├── eval_val_<run_tag>/             # Detaillierte Fehleraufschlüsselung (Validation)
 ├── eval_test_<run_tag>/            # Detaillierte Fehleraufschlüsselung (Test)
