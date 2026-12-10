@@ -121,8 +121,8 @@ Zusätzlich schlüsselt `detailed_error_breakdown(...)` MAE und RMSE nach **Prog
 
 ## 7. Quellen & Danksagung
 
-* **Datensatz** Aguilar Madrid, Ernesto (2021), “Short-term electricity load forecasting (Panama case study)”, Mendeley Data, V1, doi: 10.17632/byx7sztj59.1
+* **Datensatz** Aguilar Madrid, Ernesto (2021), “Short-term electricity load forecasting (Panama case study)”, Mendeley Data, V1, doi: 10.17632/byx7sztj59.1 (https://www.kaggle.com/datasets/saurabhshahane/electricity-load-forecasting/data)
 
-* **EDA-Vorlage:** Aaditya Vardhan, *Electricity Load Forecasting* (Kaggle) – Die explorative Datenanalyse (`eda.py`) und die daraus abgeleiteten Bereinigungsschritte.
+* **EDA-Vorlage:** Aaditya Vardhan, *Electricity Load Forecasting* (Kaggle) – Die explorative Datenanalyse (`eda.py`) und die daraus abgeleiteten Bereinigungsschritte. (https://www.kaggle.com/code/aadityavardhan/electric-load-forecasting-eda)
 
 * Unterstützung bei Code-Strukturierung, Kommentierung und Dokumentation: Gemini (Large Language Model von Google).
